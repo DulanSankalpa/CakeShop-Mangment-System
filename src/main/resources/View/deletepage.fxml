@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.jfoenix.controls.JFXButton?>
+<?import com.jfoenix.controls.JFXTextField?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="426.0" prefWidth="720.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="ControllerPanel.pageController.Deletepage">
+   <children>
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#fcfcfc" height="426.0" layoutX="-1.0" stroke="TRANSPARENT" strokeType="INSIDE" width="720.0" />
+      <AnchorPane fx:id="ancher_box" layoutY="-1.0" prefHeight="426.0" prefWidth="720.0">
+         <children>
+            <Label layoutX="67.0" layoutY="60.0" prefHeight="18.0" prefWidth="124.0" text="Enter Product ID :-  " />
+            <JFXTextField fx:id="txt_id" layoutX="174.0" layoutY="48.0" />
+            <TableView fx:id="tblCollection" layoutX="67.0" layoutY="96.0" prefHeight="246.0" prefWidth="611.0" stylesheets="@../css/style.css">
+              <columns>
+                <TableColumn fx:id="cal_id" prefWidth="59.20001220703125" text="ID" />
+                <TableColumn fx:id="cal_name" prefWidth="124.0" text="Name" />
+                  <TableColumn fx:id="cal_qty" prefWidth="75.99998474121094" text="Qty" />
+                  <TableColumn fx:id="cal_shop_name" prefWidth="104.00006103515625" text="Shop Name" />
+                  <TableColumn fx:id="cal_date" prefWidth="116.0" text="Date" />
+                  <TableColumn fx:id="cal_payment" prefWidth="134.40008544921875" text="Payment" />
+              </columns>
+            </TableView>
+            <JFXButton layoutX="576.0" layoutY="368.0" onAction="#btndelete" style="-fx-background-color: red;" text="Delete Now" textFill="WHITE">
+               <font>
+                  <Font name="System Bold Italic" size="12.0" />
+               </font>
+            </JFXButton>
+         </children></AnchorPane>
+   </children>
+</AnchorPane>

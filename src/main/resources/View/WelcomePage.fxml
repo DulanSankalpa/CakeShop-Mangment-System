@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane prefHeight="426.0" prefWidth="720.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="ControllerPanel.pageController.welcomeapage">
+   <children>
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#f4f4f4" height="426.0" stroke="TRANSPARENT" strokeType="INSIDE" width="720.0" />
+      <ImageView fitHeight="206.0" fitWidth="315.0" layoutX="229.0" layoutY="75.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../img/b74ed07962cc20e4f2c4054daf8f8491-removebg-preview.png" />
+         </image>
+      </ImageView>
+      <Label layoutX="239.0" layoutY="236.0" prefHeight="63.0" prefWidth="302.0" text="Good Day Sir | Welcome">
+         <font>
+            <Font name="Book Antiqua Bold Italic" size="20.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>
